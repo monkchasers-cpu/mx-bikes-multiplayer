@@ -1,0 +1,31 @@
+[package]
+name = "mxbikes-server"
+version = "0.1.0"
+edition = "2021"
+description = "MX Bikes Multiplayer Dedicated Server"
+
+[[bin]]
+name = "mxbikes-server"
+path = "src/main.rs"
+
+[dependencies]
+mxbikes-shared = { path = "../shared" }
+tokio = { workspace = true, features = ["full", "tracing"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true, features = ["v4", "serde", "fast-rng"] }
+parking_lot = { workspace = true }
+dashmap = { workspace = true }
+bytes = { workspace = true }
+async-trait = { workspace = true }
+futures = { workspace = true }
+rand = { workspace = true }
+clap = { workspace = true }
+config = { workspace = true }
+dirs = { workspace = true }
+notify = { workspace = true }
+socket2 = { workspace = true }
